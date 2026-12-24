@@ -77,4 +77,5 @@ else:
 
 if total >= 10000:
     print("할인: -", int(total*0.1), "원")
-    print("결제 금액:", int(total*0.9), "원")
+    
+print("결제 금액:", int(total*0.9), "원")
