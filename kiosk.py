@@ -71,7 +71,7 @@ else:
     for wish in cart:
         print((wish['name']), " X ", (wish['count']), " = ", (wish['count']*wish['price']),"원")
         total += wish['count']*wish['price']
-    print("합계:", total)
+    print("합계:", total,"원")
     
 # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
 
